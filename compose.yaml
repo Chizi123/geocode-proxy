@@ -1,0 +1,22 @@
+services:
+  geocoder-proxy:
+    build: .
+    image: dawarich-geocoder-proxy:latest
+    container_name: geocoder-proxy
+    restart: unless-stopped
+    ports:
+      - "2322:2322"
+    environment:
+      PORT: "2322"
+      CACHE_DB: /data/cache.sqlite3
+      CACHE_PRECISION: "4"
+      UPSTREAMS_FILE: /config/upstreams.json
+    volumes:
+      - ./data:/data
+      - ./upstreams.json:/config/upstreams.json:ro
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:2322/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s

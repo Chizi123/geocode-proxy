@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+data/
+*.sqlite3*
+test_geocoder_proxy.py
+upstreams.json
