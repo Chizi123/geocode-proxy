@@ -5,7 +5,7 @@
     "type": "photon",
     "priority": 0,
     "api_key": "YOUR_PHOTON_API_KEY",
-    "daily_limit": 2400,
+    "daily_limit": 2500,
     "rps": 5
   },
   {

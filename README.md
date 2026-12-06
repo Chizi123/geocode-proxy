@@ -35,7 +35,7 @@ Copy [upstreams.example.json](upstreams.example.json) to `upstreams.json` and se
     "type": "photon",
     "priority": 0,
     "api_key_file": "/run/secrets/chibigeo_api_key",
-    "daily_limit": 2400,
+    "daily_limit": 2500,
     "rps": 5
   },
   {
@@ -81,7 +81,7 @@ Copy [upstreams.example.json](upstreams.example.json) to `upstreams.json` and se
 | `api_key_file` | `""` | File path containing the API key (recommended for containers/NixOS) |
 | `api_key_header` | `"X-Api-Key"` | Header name when sending key as a header |
 | `api_key_param` | `""` (`"apiKey"` for Geoapify) | Query parameter name when sending key in URL |
-| `daily_limit` | `DAILY_LIMIT` (`2400`) | Max calls per UTC day (`0` = unlimited) |
+| `daily_limit` | `DAILY_LIMIT` (`2500`) | Max calls per UTC day (`0` = unlimited) |
 | `rps` | `UPSTREAM_RPS` (`5`) | Max requests per second to this upstream |
 | `timeout` | `UPSTREAM_TIMEOUT` (`4`) | Request timeout in seconds |
 | `block_seconds` | `BLOCK_SECONDS` (`900`) | Cooldown duration on `401`/`402`/`403`/`429` |
